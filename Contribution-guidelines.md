@@ -10,7 +10,7 @@
 6. Ask for reviews by colleagues
 7. Share it with your colleagues so they can 'like' it, comment on it, help you promote it, and most importantly: learn from it.
 
-General
+## General
 * The tone should be friendly and professional
 * Within iO we work with a lot of technologies, so keep in mind to show respect to other approaches, technologies or tech stacks
 * Example code is in de iO GitHub account or is presented in-line the article (e.g. Codepen embeds)
