@@ -11,6 +11,8 @@
 7. Ask for reviews by colleagues
 8. Share it with your colleagues so they can 'like' it, comment on it, help you promote it, and most importantly: learn from it.
 
+Example post: [github-markdown-guide.mdx](https://github.com/iodigital-com/io-technology/blob/develop/data/blog/github-markdown-guide.mdx)
+
 ## General
 * The tone should be friendly and professional
 * Within iO we work with a lot of technologies, so keep in mind to show respect to other approaches, technologies or tech stacks
