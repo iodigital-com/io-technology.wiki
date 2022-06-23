@@ -20,4 +20,4 @@ Example post: [github-markdown-guide.mdx](https://github.com/iodigital-com/io-te
 * Make your code examples short and to the point
 * You can modify the blogs at any time when you feel it's necessary
 * The blogs will become the property of iO after you contribute, credited with your name of course
-* Feel free to also post it on your own blog with a canonical url
+* Feel free to also post it on your own blog with a canonical url (preferable with message/link saying it was originally posted here)
