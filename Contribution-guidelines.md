@@ -21,3 +21,4 @@ Example post: [github-markdown-guide.mdx](https://github.com/iodigital-com/io-te
 * You can modify the blogs at any time when you feel it's necessary
 * The blogs will become the property of iO after you contribute, credited with your name of course
 * Feel free to also post it on your own blog with a canonical url (preferable with message/link saying it was originally posted here)
+* Need to write your hours? Find the most relevant project of the Center of Excellence and create a Jira issue to write them. Reach out to Raymond Muilwijk if you need help.
