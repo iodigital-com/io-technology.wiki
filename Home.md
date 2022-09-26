@@ -6,3 +6,9 @@ The iO tech blog has the following target audiences:
 * Developers around the world who are interested in learning about the discussed concepts
 * Students looking for internships and potential employees/job applicants looking for some more insight into what we do at iO
 * Prospects who want to know if iO has knowledge about a particular subject
+
+## Want to contribute?
+Thinking about contributing to the iO tech_hub? Great! We’re always looking for iO colleagues to share their knowledge with the world!
+
+[Contributing guidelines](https://techhub.iodigital.com/contribute)
+
